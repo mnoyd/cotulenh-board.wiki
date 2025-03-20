@@ -1,27 +1,3 @@
-  background-position: center;
-  background-repeat: no-repeat;
-  display: block; /* Override flex display */
-  /*display: block; /* Override flex display */
-}
-
-      const board = CommanderChessBoard(document.getElementById('board-1'), {
-        // fen: '1n8g/11/5s5/11/11/5g5/11/11/5F5/11/2N8/11',
-        fen: '3c7/11/11/11/11/11/11/11/11/1N8/2T3M4/11',
-        fen: '3c7/11/11/11/11/11/11/5(+T+M)5/11/1N9/11/11',
-        drawable: {
-          enabled: true, // Enable drawing
-          defaultSnapTo: false, // Disable snapping to squares by default
-
-  if (piece.carrying) {
-    const baseStep = 50;
-    const offsetStepX = 0.1 * baseStep;
-    const offsetStepY = -0.2 * baseStep;
-    const baseStep = 35;
-    const offsetStepX = 0.2 * baseStep;
-    const offsetStepY = -0.1 * baseStep;
-    let zIndex = parseInt(basePieceNode.style.zIndex, 10) + 1;
-
-    for (let i = 0; i < piece.carrying.length; i++) {
 # Forsyth-Edwards Notation (FEN) for Commander Chess
 
 **What is FEN?**
